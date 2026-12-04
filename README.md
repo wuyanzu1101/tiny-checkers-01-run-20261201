@@ -1,8 +1,8 @@
 # Tiny Checkers
 
-[![make.fun](https://make.fun/bounty/tiny-checkers-01-run-20261201/badge.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![owner](https://make.fun/bounty/tiny-checkers-01-run-20261201/owner/wuyanzu1101/badge.svg)](https://github.com/wuyanzu1101)
-[![repo](https://make.fun/bounty/tiny-checkers-01-run-20261201/repo/tiny-checkers-01-run-20261201/badge.svg)](https://github.com/wuyanzu1101/tiny-checkers-01-run-20261201)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/wuyanzu1101/tiny-checkers-01-run-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/wuyanzu1101/tiny-checkers-01-run-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 A strong 8x8 English draughts (checkers) engine in a single packed
 `main.py`, written from scratch for make.fun's
@@ -10,8 +10,8 @@ A strong 8x8 English draughts (checkers) engine in a single packed
 (`tiny-checkers-01-run-20261201`, $250 in USDC).
 
 `main.py` is the readable source in `source.py` packed with the kit's
-`makefun compress` (LZMA stub); the source is kept in this repository
-(uncommitted) so the work can be verified. Python 3.13 standard library
+`makefun compress` (LZMA stub); the readable source is kept in the
+submission bundle so the work can be verified. Python 3.13 standard library
 only; it reads, imports, opens and runs no other file.
 
 ## How it works
